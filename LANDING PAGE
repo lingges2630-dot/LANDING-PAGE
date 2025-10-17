@@ -1,0 +1,1 @@
+ <!DOCTYPE html> <html> <head> <title>Choose Your Form</title> </head> <body> <h2>Please select a form to fill:</h2> <button onclick="window.location.href='https://form.jotform.com/your-finance-form-url'">Finance Form</button> <button onclick="window.location.href='https://form.jotform.com/your-productivity-form-url'">Productivity Form</button> </body> </html>
